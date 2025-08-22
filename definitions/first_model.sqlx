@@ -1,8 +1,6 @@
 
 config { 
-    type: "view",
-    schema: "test_ds"
+    type: "table"
      }
 
-SELECT "Test" as name,
-        "Test2" as name2
+SELECT "dataform" as name, "GCP" as platform
