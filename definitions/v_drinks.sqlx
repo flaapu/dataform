@@ -1,0 +1,13 @@
+config {
+    type: "view"
+}
+
+SELECT
+  DISTINCT drink_id,
+  drink_name
+FROM
+  ${
+      ref(
+          "drinks"
+      )
+  }

@@ -1,0 +1,6 @@
+config {
+    type: "declaration",
+    database: "eminent-parsec-469018-n1",
+    schema: "raw",
+    name: "drinks"
+}
