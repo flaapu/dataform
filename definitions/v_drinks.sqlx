@@ -4,7 +4,8 @@ config {
 
 SELECT
   DISTINCT drink_id,
-  drink_name
+  drink_name,
+  '${dataform.projectConfig.vars.execution_date}' as execution_date
 FROM
   ${
       ref(

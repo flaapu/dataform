@@ -1,0 +1,13 @@
+config {
+    type: "incremental",
+    schema: "dataform",
+    uniqueKey: ["meal_id", "drink_id"]
+}
+
+
+SELECT DISTINCT drink_id, meal_id, drink_name, meal_name
+
+FROM ${ref("drinks")} 
+JOIN ${ref("meals")} using (drink_id) 
+GROUP BY ALL
+LIMIT 1000

@@ -1,0 +1,10 @@
+config {
+    type: "table",
+    schema: "raw"
+}
+
+SELECT *, '${dataform.projectConfig.vars.country}' as country
+FROM
+  ${ref("drinks")}
+
+  WHERE date='${dataform.projectConfig.vars.execution_date}'

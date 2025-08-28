@@ -1,0 +1,9 @@
+{
+    "defaultSchema": "raw",
+    "assertionSchema": "dataform_assertions",
+    "warehouse": "bigquery",
+    "defaultDatabase": "eminent-parsec-469018-n1",
+    "defaultLocation": "southamerica-east1",
+    "vars":
+        {"execution_date": "2024-05-07"}
+}
