@@ -1,2 +1,6 @@
 node_modules/
+<<<<<<< HEAD
 workflow_settings.yaml
+=======
+.df-credentials.json
+>>>>>>> refs/heads/main

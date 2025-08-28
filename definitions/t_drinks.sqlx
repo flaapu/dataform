@@ -1,10 +1,19 @@
 config {
     type: "table",
-    schema: "raw"
+    schema: "dataform",
+    // las aserciones son consultas SQL 
+    // que validan la calidad de tus datos, asegurándose de que ninguna 
+    // fila incumpla una regla específica
+    assertions:{
+        uniqueKey: ["drink_id"],
+        nonNull: ["drink_id", "drink_name"],
+        rowConditions:[
+            'date >= "2014-05-05"',
+            // 'email like "%@%.%"'
+            'calories < 500'
+        ]
+    }
 }
-
-SELECT *, '${dataform.projectConfig.vars.country}' as country
+SELECT *
 FROM
   ${ref("drinks")}
-
-  WHERE date='${dataform.projectConfig.vars.execution_date}'

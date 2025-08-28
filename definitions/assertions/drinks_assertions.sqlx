@@ -1,0 +1,8 @@
+config {
+    type: "assertion"
+}
+
+SELECT * 
+FROM ${ref("drinks")}
+WHERE calories IS NOT NULL
+  AND CAST(calories AS INT64) > 0
